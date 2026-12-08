@@ -12,4 +12,6 @@ test('Client Portal Login', async ({page}) => {
     await expect(page).toHaveURL(/.*dashboard\/insights/);
     await expect(page).toHaveURL('https://authorities.preprod.dataflowgroup.com/en/dashboard/insights');
 
+    console.log("Login Successful");
+
 })
