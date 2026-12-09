@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { get, request } from 'http';
 
 // Use a single test block for both creation and retrieval
-test('Create and get a partner by ID', async ({ request }) => {
+test('@db-mutate Create and get a partner by ID', async ({ request }) => {
   // 1. Create a partner
   const createResponse = await request.post('http://partne-nlbc3-xvq5jzi03mvm-6f69124e64f52464.elb.ap-south-1.amazonaws.com/partner', {
     data: {

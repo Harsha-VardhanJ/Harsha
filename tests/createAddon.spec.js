@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 // Create Addon@express price for multiple client contracts
-test('Create Addon@express for multiple client contracts', async ({ request }) => {
+test('@db-mutate Create Addon@express for multiple client contracts', async ({ request }) => {
 
     test.setTimeout(300000);
 

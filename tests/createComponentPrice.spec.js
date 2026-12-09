@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('Create verification prices for Components', async ({ request }) => {
+test('@db-mutate Create verification prices for Components', async ({ request }) => {
 
     test.setTimeout(300000);
 

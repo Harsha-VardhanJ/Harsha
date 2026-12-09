@@ -71,16 +71,10 @@ test('Launch Client App', async ({ page }) => {
   await expect(page.locator(".mt-5 label")).toHaveText(userMail);
   await page.locator("[placeholder='Select Country']").pressSequentially('united', { delay: 150 });
   const dropDownValues = page.locator(".ta-results");
-  await dropDownValues.waitFor();
-  const optionsCount = await dropDownValues.locator("button").count();
-
-  for (let i = 0; i < optionsCount; i++) {
-    const countryText = await dropDownValues.locator("button").nth(i).textContent();
-    if (countryText === " United Kingdom") {
-      await (dropDownValues.locator("button").nth(i)).click();
-      break;
-    }
-  }
+  await expect(dropDownValues).toBeVisible();
+  const unitedKingdomOption = dropDownValues.locator("button").filter({ hasText: /^\s*United Kingdom\s*$/ });
+  await expect(unitedKingdomOption).toBeVisible();
+  await unitedKingdomOption.click();
 
   await page.locator(".action__submit").click();
 

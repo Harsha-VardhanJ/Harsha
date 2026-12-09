@@ -1,4 +1,4 @@
-const { request } = require('@playwright/test');
+/* const { request } = require('@playwright/test');
 const readline = require('readline');
 
 // Prompt for user input
@@ -215,4 +215,4 @@ function askUser(question) {
     console.log("❌ Error updating User table:", err.message);
   }
   await apiContext.dispose();
-})()
+})() */

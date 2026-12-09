@@ -2,7 +2,7 @@ import { test, expect, request as baseRequest } from '@playwright/test';
 
 // Append licensingExamination component to multiple contracts
 
-test('Append ComponentType@licensingExamination to multiple client contracts', async ({ request }) => {
+test('@db-mutate Append ComponentType@licensingExamination to multiple client contracts', async ({ request }) => {
 
   const clientContractIds = [
     
