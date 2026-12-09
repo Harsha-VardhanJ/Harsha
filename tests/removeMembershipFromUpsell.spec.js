@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 // Remove Membership component from allowedToUpsellComponentTypeIds in multiple contracts
 
-test('Remove ComponentType@membership from upsell components in client contracts', async ({ request }) => {
+test('@db-mutate Remove ComponentType@membership from upsell components in client contracts', async ({ request }) => {
     // Add your contract IDs here
     const clientContractIds = [
         'ClientContract@d67dde80-6b3b-445d-b059-19bcbc3a0272',

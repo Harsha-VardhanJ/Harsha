@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 // Configure Duplicate Detection Policies for multiple client contracts
-test('Configure Duplicate Detection Policies for multiple client contracts', async ({ request }) => {
+test('@db-mutate Configure Duplicate Detection Policies for multiple client contracts', async ({ request }) => {
 
     test.setTimeout(300000);
 

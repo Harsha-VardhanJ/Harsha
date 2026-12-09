@@ -4,7 +4,7 @@ const { customTest } = require('./Utils/test-base');
 const dataset = JSON.parse(JSON.stringify(require('./Utils/placeOrderTestData.json')));
 
 test.describe.configure({mode: 'serial'});
-customTest('Login and Create Order', async ({ page, testDataForOrder }) => {
+customTest('@db-mutate Login and Create Order', async ({ page, testDataForOrder }) => {
     const poManager = new POManager(page);
 
     const loginPage = await poManager.getLoginPage();
@@ -27,7 +27,7 @@ customTest('Login and Create Order', async ({ page, testDataForOrder }) => {
 
 for (const data of dataset) {
 
-    test(`Create Order of ${data.productName}`, async ({ page }) => {
+    test(`@db-mutate Create Order of ${data.productName}`, async ({ page }) => {
 
         const poManager = new POManager(page);
 

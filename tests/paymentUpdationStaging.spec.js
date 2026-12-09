@@ -1,8 +1,8 @@
 import { test, expect, request as baseRequest } from '@playwright/test';
  
-const verificationRequestId = 'VerificationRequest@17011faa-65db-46af-9951-97c95efa703c';
+// const verificationRequestId = 'VerificationRequest@17011faa-65db-46af-9951-97c95efa703c';
 //Get Verification request payment by vrid
-test('Check verification request payment by ID', async ({ request }) => {
+/* test('Check verification request payment by ID', async ({ request }) => {
   
   const url = `http://verifi-nlbC3-ZJcAM64tgQPc-6e27e17a311732f9.elb.ap-south-1.amazonaws.com/verification-request-payment/index/${verificationRequestId}`;
 
@@ -111,5 +111,5 @@ test('Trigger pre-validation-integrity-check API', async () => {
   console.log('✅ pre-validation-integrity-check triggered successfully');
 });
 
-
+*/
 
